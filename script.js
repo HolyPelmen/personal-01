@@ -52,7 +52,7 @@ const extraCats = document.getElementById('extra-cats');
 
 const EXTRA_CATS_DELAY = 41_000; // мс після відкриття екрана з котом
 
-const LOVE_LIMIT = 1;
+const LOVE_LIMIT = 24;
 
 let introIndex = 0;
 let current = 0;
