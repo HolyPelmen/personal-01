@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@300..800&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <title>Каханій</title>
+</head>
+<body>
+    <div id="intro" class="container">
+        <p>Скажи, а ти знаєш наскільки я тебе кохаю????</p>
+        <p hidden>Напевно нє</p>
+        <p hidden>Пропоную пройти тест</p>
+        <button type="button" id="next" class="button-53">Далі</button>
+    </div>
+
+    <form id="quiz" hidden>
+        <p id="progress"></p>
+        <fieldset>
+            <legend id="question"></legend>
+            <div id="options" class="options"></div>
+        </fieldset>
+        <p id="hint" aria-live="polite"></p>
+    </form>
+
+    <dialog id="congrats">
+        <p id="congrats-text"></p>
+        <form method="dialog">
+            <button class="button-53">Далі</button>
+        </form>
+    </dialog>
+
+    <div id="heart" hidden>
+        <p>Натисни стільки разів, скільки разів на день я би хотів казати тобі, що кохаю тебе</p>
+        <p id="counter" aria-live="polite">0</p>
+        <button type="button" id="heart-btn" aria-label="Серце">
+            <svg viewBox="0 0 24 24" width="200" height="200" fill="red" aria-hidden="true">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+        </button>
+        <div id="love-text" hidden>
+            <p>Насправді, я би хотів казати тобі, що кохаю щосекунди, але ти заїбешся натискати 86400 разів</p>
+            <p>Я дуже ціную рік, що ми провели разом, це найкращий етап мого життя</p>
+            <p>Навіть попри негаразди, що у нас виникають, попри те, що пристрасті вже не так багато, як на початку</p>
+            <p>Я кохаю тебе за твою доброту, турботу, за те яка ти весела і як злишся на своїх замовників (мені це дійсно подобається, хоч не завжди видно)</p>
+            <p>Я знаю, що можу тобі довіряти. Я хочу бути для тебе опорою, на яку ти можеш розраховувати, хочу підтримувати тебе та радіти від твоєї посмішки</p>
+            <p>І я хотів би подякувати тобі. За все. За те, що терпиш мене, з численними недоліками, за те, що я роблю тобі мало сюрпризів, гризу одяг не мию посуд тощо тощо тощо</p>
+            <p>За останній рік ти стала центральною фігурою в моєму житті. Я не можу уявити його без тебе.. Можливо я би пішов добровольцем, як планував до нашої зустрічі, а може тихо гнив в 4 стінах, нікому не потрібний</p>
+            <p>Але, ми зустрілись. Я досі пам'ятаю з яким ритмом билось моє серце після нашої першої зустрічі (ліфт тоді працював), ніколи цього не забуду</p>
+            <p>Ніколи не забуду як сильно тебе кохаю</p>
+            <p>Але і ти не забувай інколи давати мені копняка, щоби я не забував показувати це, а не тільки пускати марні слова</p>
+            <p>Якщо хочеш подивитися на прикольного кота, що крутиться під дабстеп клікай далі</p>
+            <button type="button" id="cat-btn" class="button-53">Далі</button>
+        </div>
+    </div>
+
+    <div id="cat" hidden>
+        <div class="cat-stage">
+            <img src="images/maxwell-meme-rainbow.gif" class="main-cat" alt="Кіт крутиться під дабстеп">
+            <!-- З'являються через 40 секунд після відкриття екрана -->
+            <div id="extra-cats" hidden>
+                <img src="images/cat-dance-cat.gif" alt="">
+                <img src="images/cat-kenneduck.gif" alt="">
+                <img src="images/plongus-mcnyale.gif" alt="">
+                <img src="images/spinning-cat.gif" alt="">
+            </div>
+        </div>
+        <!-- src підставляється з data-src тільки на цьому екрані, щоб музика не стартувала раніше -->
+        <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" data-src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A341372418&color=%23ff5500&auto_play=true&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

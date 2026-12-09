@@ -1,0 +1,229 @@
+[hidden] {
+    display: none !important;
+}
+
+html {
+    background-color: #e6b3ac;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-family: "Shantell Sans", sans-serif;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+legend {
+    margin-inline: auto;
+}
+
+/* Тест */
+#quiz {
+    width: 100%;
+    max-width: 480px;
+}
+
+#progress {
+    margin: 0 0 .5rem;
+    font-size: .875rem;
+    opacity: .6;
+}
+
+#quiz fieldset {
+    margin: 0;
+    padding: 0;
+    border: none;
+    min-width: 0;
+}
+
+#quiz legend {
+    padding: 0 0 1rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: .5rem;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    padding: .75rem 1rem;
+    border: 1px solid #000;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color .15s;
+}
+
+.options label:hover {
+    background-color: rgb(61 209 231 / .15);
+}
+
+.options label:has(input:checked) {
+    background-color: #3DD1E7;
+}
+
+.options input {
+    margin: 0;
+    flex-shrink: 0;
+    accent-color: #000;
+}
+
+#hint {
+    margin: 1rem 0 0;
+    font-style: italic;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CSS */
+.button-53 {
+  background-color: #3DD1E7;
+  border: 0 solid #E5E7EB;
+  box-sizing: border-box;
+  color: #000000;
+  display: flex;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  justify-content: center;
+  line-height: 1.75rem;
+  padding: .75rem 1.65rem;
+  position: relative;
+  text-align: center;
+  text-decoration: none #000000 solid;
+  text-decoration-thickness: auto;
+  width: 100%;
+  max-width: 460px;
+  position: relative;
+  cursor: pointer;
+  transform: rotate(-2deg);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.button-53:focus {
+  outline: 0;
+}
+
+.button-53:after {
+  content: '';
+  position: absolute;
+  border: 1px solid #000000;
+  bottom: 4px;
+  left: 4px;
+  width: calc(100% - 1px);
+  height: calc(100% - 1px);
+}
+
+.button-53:hover:after {
+  bottom: 2px;
+  left: 2px;
+}
+
+@media (min-width: 768px) {
+  .button-53 {
+    padding: .75rem 3rem;
+    font-size: 1.25rem;
+  }
+}
+
+#heart-btn {
+    background-color: transparent;
+    border: 0;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+#heart-btn svg {
+    transition: fill .2s;
+}
+
+#heart-btn:hover svg {
+    fill: #fb5741;
+}
+/* .button-53 — блочний flex, тож text-align його не центрує */
+#cat-btn {
+    margin-inline: auto;
+}
+
+/* Екран з котом: на весь екран, коти зверху, плеєр унизу */
+#cat {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Рейв-фон: неоновий градієнт, кольори якого прокручуються по всьому спектру */
+#cat::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(135deg, #ff00cc, #7a00ff, #00e5ff, #00ff85, #ffee00);
+    animation: rave 4s linear infinite;
+}
+
+@keyframes rave {
+    to {
+        filter: hue-rotate(360deg);
+    }
+}
+
+/* Вся вільна площа над плеєром: від неї рахуються центр і кути */
+.cat-stage {
+    position: relative;
+    flex: 1;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.main-cat,
+#extra-cats img {
+    position: absolute;
+}
+
+/* Центральний кіт: посередині, не ширше 60% екрана і не вище 70% площі */
+.main-cat {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: min(484px, 60vw);
+    max-height: 70%;
+}
+
+/* Маленькі коти: у кутах площі, з відступом від країв */
+#extra-cats img {
+    max-width: min(200px, 25vw);
+    max-height: 35%;
+}
+
+#extra-cats img:nth-child(1) { top: 1.5rem;    left: 1.5rem; }
+#extra-cats img:nth-child(2) { top: 1.5rem;    right: 1.5rem; }
+#extra-cats img:nth-child(3) { bottom: 1.5rem; left: 1.5rem; }
+#extra-cats img:nth-child(4) { bottom: 1.5rem; right: 1.5rem; }
+
+#cat iframe {
+    display: block;
+    flex-shrink: 0;
+}
